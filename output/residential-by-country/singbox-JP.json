@@ -5,13 +5,13 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 01 (家宽) - xiaohe",
-      "server": "104.20.53.138",
+      "tag": "🇯🇵 日本 (Japan) 01 (家宽) - xiaohe",
+      "server": "188.114.97.1",
       "server_port": 443,
-      "uuid": "bedea47f-393b-4064-a80d-443ffb1b4e10",
+      "uuid": "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311",
       "tls": {
         "enabled": true,
-        "server_name": "weikeduo.dpdns.org",
+        "server_name": "orc.a56.me",
         "insecure": false,
         "utls": {
           "enabled": true,
@@ -20,9 +20,9 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/pyip=ProxyIP.FR.CMLiussss.net",
+        "path": "/cdnws",
         "headers": {
-          "Host": "weikeduo.dpdns.org"
+          "Host": "orc.a56.me"
         }
       }
     },
@@ -31,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇷 法国 (France) 01 (家宽) - xiaohe"
+        "🇯🇵 日本 (Japan) 01 (家宽) - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇷 法国 (France) 01 (家宽) - xiaohe"
+        "🇯🇵 日本 (Japan) 01 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
